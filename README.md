@@ -15,7 +15,6 @@ Track every desktop, printer, scanner, UPS and biometric device from **purchase 
 
 [Features](#-features) · [Quick Start](#-quick-start) · [AI Engine](#-ai-engine) · [Roles](#-role-based-access) · [Security](#-security)
 
-<img src="docs/banner.png" alt="AAI Asset Intelligence Platform" width="100%"/>
 
 </div>
 
