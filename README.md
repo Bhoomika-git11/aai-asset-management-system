@@ -13,9 +13,9 @@ Track every desktop, printer, scanner, UPS and biometric device from **purchase 
 ![SQLite](https://img.shields.io/badge/SQLite-sql.js-003B57?logo=sqlite&logoColor=white&style=flat-square)
 ![Three.js](https://img.shields.io/badge/Three.js-3D-000000?logo=threedotjs&logoColor=white&style=flat-square)
 
-[Features](#-features) · [Screenshots](#-screenshots) · [Quick Start](#-quick-start) · [AI Engine](#-ai-engine) · [Roles](#-role-based-access) · [Security](#-security)
+[Features](#-features) · [Quick Start](#-quick-start) · [AI Engine](#-ai-engine) · [Roles](#-role-based-access) · [Security](#-security)
 
-<img src="docs/screenshots/dashboard.png" alt="Admin dashboard" width="100%"/>
+<img src="docs/banner.png" alt="AAI Asset Intelligence Platform" width="100%"/>
 
 </div>
 
@@ -38,15 +38,6 @@ Managing thousands of IT assets across buildings, departments and regional offic
 | 📑 **Reports** | One-click PDF and Excel export |
 | 🔐 **Security** | JWT auth, bcrypt, Helmet, server and client RBAC, full audit log |
 | ⚡ **Productivity** | Command palette (`Ctrl/⌘ + K`) for global search, immersive 3D landing scene |
-
-## 📸 Screenshots
-
-<table>
-  <tr>
-    <td width="50%"><img src="docs/screenshots/login.png" alt="Login"/><br/><sub><b>Role-based secure login</b></sub></td>
-    <td width="50%"><img src="docs/screenshots/inventory.png" alt="Inventory"/><br/><sub><b>Inventory with lifecycle status</b></sub></td>
-  </tr>
-</table>
 
 ## 🤖 AI Engine
 
@@ -132,7 +123,7 @@ Permissions are enforced on both the client (route guards) and the server (middl
 aai-asset-manager/
 ├── client/          # React app: pages, charts, components, 3D scene
 ├── server/          # Express API: routes, controllers, middleware, AI engine, seeds
-├── docs/            # Screenshots
+├── docs/            # README banner
 ├── start-dev.bat
 └── start-production.bat
 ```
